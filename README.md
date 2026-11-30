@@ -1,5 +1,13 @@
 # PhoneCam
 
+> ### Destek / Support
+> Bu proje işinize yaradıysa küçük bir bağışla destek olabilirsiniz: yılbaşında ailemle vakit geçirmek için uçak bileti alabilmek istiyorum. Teşekkürler 🙂
+> *If this project helps you, a small donation would mean a lot: I'd like to buy a plane ticket to spend New Year's with my family. Thank you!*
+>
+> **USDT (TRC20 / Tron):** `TNgv4mS487ehi96rg5TF5Lgij9fbtASXMM`
+>
+> Yalnızca **TRC20 (Tron)** ağından USDT gönderin; başka ağdan gönderilen para kaybolabilir. / Send USDT on the **TRC20 (Tron)** network only; funds sent on another network can be lost.
+
 Use an Android phone as a webcam, microphone and speaker on a Mac, over Wi-Fi.
 The phone's camera shows up as a normal camera (**PhoneCam**) in Telegram, Zoom, OBS, FaceTime and browsers,
 its microphone as **PhoneCam Mikrofon**, and **PhoneCam Hoparlör** plays the Mac's sound on the phone's loudspeaker.
