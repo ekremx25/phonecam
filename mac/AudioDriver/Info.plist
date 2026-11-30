@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>com.phonecam.audio</string>
+<key>CFBundleName</key><string>PhoneCamAudio</string>
+<key>CFBundleExecutable</key><string>PhoneCamAudio</string>
+<key>CFBundlePackageType</key><string>BNDL</string>
+<key>CFBundleShortVersionString</key><string>1.3</string>
+<key>CFBundleVersion</key><string>VERSION</string>
+<key>CFPlugInFactories</key><dict>
+  <key>B6F1E0C2-5A3D-4E8B-9C71-50484F4E4155</key><string>PhoneCamAudio_Create</string>
+</dict>
+<key>CFPlugInTypes</key><dict>
+  <key>443ABAB8-E7B3-491A-B985-BEB9187030DB</key><array><string>B6F1E0C2-5A3D-4E8B-9C71-50484F4E4155</string></array>
+</dict>
+</dict></plist>

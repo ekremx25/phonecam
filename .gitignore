@@ -1,0 +1,8 @@
+toolchain/
+build/
+mac/build/
+android/build/
+dist/
+*.keystore
+*.jks
+.DS_Store
